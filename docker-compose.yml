@@ -1,4 +1,3 @@
-version: '3'
 services:
 
   zookeeper:
@@ -176,7 +175,6 @@ services:
       - minio
     networks:
       - spark_network
-
 
 
   dev:

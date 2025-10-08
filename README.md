@@ -48,7 +48,7 @@ Notas:
    ```
    make run_spark
    ou
-   python src/main.py data/mnm_dataset.csv
+   python src/main.py data/mm_dataset.csv
    ```
 
 ### Opção B: Abrir no Dev Container (PyCharm Professional)
@@ -114,7 +114,7 @@ pyspark --version
 make up
 
 # Execute scripts locais
-uv run python src/main.py data/mnm_dataset.py
+uv run python src/main.py data/mm_dataset.csv
 ```
 
 **Nota**: `uv` gerencia automaticamente o ambiente virtual - não há necessidade de ativar/desativar manualmente!

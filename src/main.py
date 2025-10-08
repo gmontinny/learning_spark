@@ -14,7 +14,7 @@ if __name__ == "__main__":
         .getOrCreate()
     )
     # Obtém o nome do arquivo do conjunto de dados M&M a partir dos argumentos da linha de comando
-    mnm_file = sys.argv[1]
+    mnm_file = f"/opt/spark/work-dir/{sys.argv[1]}"
     # Lê o arquivo para um DataFrame do Spark usando o formato CSV
     # inferindo o esquema e especificando que o arquivo
     # contém um cabeçalho, que fornece nomes de coluna para os campos separados por vírgula.
