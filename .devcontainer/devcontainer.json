@@ -1,0 +1,28 @@
+{
+  "name": "spark-pyspark-dev",
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "dev",
+  "runServices": [
+    "zookeeper", "kafka", "schema-registry",
+    "minio", "starrocks-fe-0", "starrocks-be-0", "superset",
+    "spark-connect"
+  ],
+  "features": {
+
+	},
+  "workspaceFolder": "/workspace",
+  "overrideCommand": false,
+  "updateRemoteUserUID": true,
+  "envFile": "../.env",
+
+  "customizations": {
+    "jetbrains": {
+      "ide": "pycharm"
+    }
+  },
+
+  "postCreateCommand": "uv sync --locked  && uv run pre-commit install",
+  "mounts": [
+    "source=uv-cache,target=/root/.cache/uv,type=volume"
+  ]
+}
