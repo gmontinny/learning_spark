@@ -48,6 +48,24 @@ O coração do projeto é o arquivo `docker-compose.yml`, que define e configura
 - **Build:** `.devcontainer/Dockerfile`
 - **Função:** Este é o ambiente de desenvolvimento principal. Ele contém todas as ferramentas e dependências necessárias para trabalhar no projeto, incluindo Python, `uv` e as bibliotecas do Spark. O código-fonte do projeto é montado como um volume, permitindo o desenvolvimento iterativo.
 
+## O Ambiente de Desenvolvimento com Dev Containers
+
+Uma peça fundamental deste projeto é o uso de **Dev Containers** (Contêineres de Desenvolvimento). Mas o que é isso e por que é tão útil?
+
+Um Dev Container é um ambiente de desenvolvimento Docker em execução que é usado como um espaço de trabalho completo. Ele é definido por arquivos dentro de uma pasta `.devcontainer` no repositório. A configuração principal (`.devcontainer/devcontainer.json`) informa a ferramentas como o VS Code como acessar (ou criar) um ambiente de desenvolvimento com um conjunto bem definido de ferramentas e pré-requisitos.
+
+Neste projeto, o serviço `dev` no `docker-compose.yml` é, na verdade, o nosso Dev Container.
+
+### Utilidades e Vantagens
+
+1.  **Consistência e Reprodutibilidade:** A principal vantagem é garantir que todos os desenvolvedores, e até mesmo os pipelines de automação, usem exatamente o mesmo ambiente. O `Dockerfile` dentro de `.devcontainer` define o sistema operacional, as dependências do sistema (como Python e `uv`), as variáveis de ambiente e as ferramentas. Isso elimina o clássico problema de "funciona na minha máquina".
+
+2.  **Isolamento:** O ambiente de desenvolvimento fica completamente isolado do sistema operacional do host. Você não precisa instalar Python, Spark ou qualquer outra ferramenta diretamente na sua máquina, evitando conflitos de versão e mantendo seu sistema limpo.
+
+3.  **Facilidade de Onboarding:** Para um novo desenvolvedor começar a trabalhar no projeto, basta clonar o repositório e abri-lo no VS Code com a extensão Dev Containers. O ambiente será construído e configurado automaticamente. Isso reduz drasticamente o tempo de configuração inicial.
+
+4.  **Integração com o Ecossistema:** Como visto no `docker-compose.yml`, o contêiner `dev` é pré-configurado para se comunicar com todos os outros serviços (Kafka, MinIO, Spark Connect) na mesma rede Docker. As variáveis de ambiente como `KAFKA_BOOTSTRAP_SERVERS` e `SPARK_CONNECT_URL` já estão apontando para os locais corretos dentro da rede de contêineres, tornando a interação entre os serviços transparente para o desenvolvedor.
+
 ## Fluxo de Dados
 
 O fluxo de dados típico neste ambiente é o seguinte:

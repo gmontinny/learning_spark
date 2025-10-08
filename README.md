@@ -184,6 +184,8 @@ make browse
 
 ## Solução de problemas
 
+- **Erro "KAFKA_PROCESS_ROLES is required"**: Este erro foi corrigido na configuração do Kafka. Se ainda ocorrer, execute `docker compose down` e `docker compose up -d` para recriar os contêineres.
+
 - “Classe não encontrada” para conectores: verifique se o Docker baixou as imagens com sucesso e se o contêiner do Spark Connect está em execução. A lista `--packages` é definida em `docker-compose.yml` no serviço `spark-connect`.
 - Erros de autenticação S3/MinIO: verifique as credenciais do `.env` e se as configurações `spark.hadoop.fs.s3a.*` estão presentes (veja `spark-connect/conf/*`).
 - Conectividade com o Kafka: do host, use `localhost:9092`; de contêineres, use `kafka:9093`.
