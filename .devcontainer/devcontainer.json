@@ -1,8 +1,14 @@
 {
-  "name": "spark-pyspark-dev",
-  "dockerComposeFile": ["../docker-compose.yml"],
-  "service": "dev",
+  "name": "airflow-dev",
+  "dockerComposeFile": ["../docker-compose-airflow.yml"],
+  "service": "airflow-worker",
   "runServices": [
+    "postgres",
+    "redis",
+    "airflow-webserver",
+    "airflow-scheduler",
+    "airflow-worker",
+    "airflow-triggerer",
     "zookeeper", "kafka", "schema-registry",
     "minio", "starrocks-fe-0", "starrocks-be-0", "superset",
     "spark-connect"
@@ -10,7 +16,7 @@
   "features": {
 
 	},
-  "workspaceFolder": "/workspace",
+  "workspaceFolder": "/opt/airflow/dags",
   "overrideCommand": false,
   "updateRemoteUserUID": true,
   "envFile": "../.env",
@@ -28,7 +34,7 @@
         "tamasfe.even-better-toml"
       ],
       "settings": {
-        "python.defaultInterpreterPath": "/workspace/.venv/bin/python",
+        "python.defaultInterpreterPath": "/opt/airflow/dags/.venv/bin/python",
         "python.analysis.typeCheckingMode": "basic",
         "ruff.enable": true,
         "python.testing.pytestEnabled": true,
@@ -38,7 +44,7 @@
 
     "jetbrains": {
       "ide": "pycharm"
-    },
+    }
 
   },
 

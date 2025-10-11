@@ -1,0 +1,63 @@
+[2025-10-11T10:57:32.363+0000] {processor.py:186} INFO - Started process (PID=133) to work on /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:57:32.364+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pyspark_demo.py for tasks to queue
+[2025-10-11T10:57:32.366+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:57:32.365+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:57:32.379+0000] {processor.py:925} INFO - DAG(s) 'pyspark_demo' retrieved from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:57:32.409+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:57:32.409+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-11T10:57:32.427+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:57:32.427+0000] {dag.py:4180} INFO - Setting next_dagrun for pyspark_demo to None, run_after=None
+[2025-10-11T10:57:32.439+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pyspark_demo.py took 0.080 seconds
+[2025-10-11T10:58:03.253+0000] {processor.py:186} INFO - Started process (PID=141) to work on /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:58:03.254+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pyspark_demo.py for tasks to queue
+[2025-10-11T10:58:03.256+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:58:03.256+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:58:03.268+0000] {processor.py:925} INFO - DAG(s) 'pyspark_demo' retrieved from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:58:03.289+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:58:03.289+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-11T10:58:03.306+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:58:03.306+0000] {dag.py:4180} INFO - Setting next_dagrun for pyspark_demo to None, run_after=None
+[2025-10-11T10:58:03.318+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pyspark_demo.py took 0.069 seconds
+[2025-10-11T10:58:34.166+0000] {processor.py:186} INFO - Started process (PID=143) to work on /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:58:34.167+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pyspark_demo.py for tasks to queue
+[2025-10-11T10:58:34.169+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:58:34.169+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:58:34.182+0000] {processor.py:925} INFO - DAG(s) 'pyspark_demo' retrieved from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:58:34.200+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:58:34.200+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-11T10:58:34.216+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:58:34.216+0000] {dag.py:4180} INFO - Setting next_dagrun for pyspark_demo to None, run_after=None
+[2025-10-11T10:58:34.230+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pyspark_demo.py took 0.069 seconds
+[2025-10-11T10:59:05.038+0000] {processor.py:186} INFO - Started process (PID=151) to work on /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:59:05.038+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pyspark_demo.py for tasks to queue
+[2025-10-11T10:59:05.039+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:59:05.039+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:59:05.050+0000] {processor.py:925} INFO - DAG(s) 'pyspark_demo' retrieved from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:59:05.068+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:59:05.067+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-11T10:59:05.082+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:59:05.082+0000] {dag.py:4180} INFO - Setting next_dagrun for pyspark_demo to None, run_after=None
+[2025-10-11T10:59:05.094+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pyspark_demo.py took 0.060 seconds
+[2025-10-11T10:59:35.984+0000] {processor.py:186} INFO - Started process (PID=159) to work on /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:59:35.985+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pyspark_demo.py for tasks to queue
+[2025-10-11T10:59:35.987+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:59:35.987+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:59:35.999+0000] {processor.py:925} INFO - DAG(s) 'pyspark_demo' retrieved from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T10:59:36.018+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:59:36.017+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-11T10:59:36.034+0000] {logging_mixin.py:190} INFO - [2025-10-11T10:59:36.034+0000] {dag.py:4180} INFO - Setting next_dagrun for pyspark_demo to None, run_after=None
+[2025-10-11T10:59:36.045+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pyspark_demo.py took 0.065 seconds
+[2025-10-11T11:00:06.933+0000] {processor.py:186} INFO - Started process (PID=167) to work on /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:00:06.934+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pyspark_demo.py for tasks to queue
+[2025-10-11T11:00:06.935+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:00:06.935+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:00:06.947+0000] {processor.py:925} INFO - DAG(s) 'pyspark_demo' retrieved from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:00:06.965+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:00:06.965+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-11T11:00:06.981+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:00:06.981+0000] {dag.py:4180} INFO - Setting next_dagrun for pyspark_demo to None, run_after=None
+[2025-10-11T11:00:06.992+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pyspark_demo.py took 0.063 seconds
+[2025-10-11T11:00:37.872+0000] {processor.py:186} INFO - Started process (PID=175) to work on /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:00:37.872+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pyspark_demo.py for tasks to queue
+[2025-10-11T11:00:37.874+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:00:37.873+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:00:37.886+0000] {processor.py:925} INFO - DAG(s) 'pyspark_demo' retrieved from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:00:37.905+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:00:37.905+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-11T11:00:37.920+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:00:37.920+0000] {dag.py:4180} INFO - Setting next_dagrun for pyspark_demo to None, run_after=None
+[2025-10-11T11:00:37.931+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pyspark_demo.py took 0.063 seconds
+[2025-10-11T11:01:08.818+0000] {processor.py:186} INFO - Started process (PID=183) to work on /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:01:08.819+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pyspark_demo.py for tasks to queue
+[2025-10-11T11:01:08.820+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:01:08.820+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:01:08.832+0000] {processor.py:925} INFO - DAG(s) 'pyspark_demo' retrieved from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:01:08.850+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:01:08.850+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-11T11:01:08.865+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:01:08.865+0000] {dag.py:4180} INFO - Setting next_dagrun for pyspark_demo to None, run_after=None
+[2025-10-11T11:01:08.876+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pyspark_demo.py took 0.062 seconds
+[2025-10-11T11:01:39.760+0000] {processor.py:186} INFO - Started process (PID=191) to work on /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:01:39.760+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/pyspark_demo.py for tasks to queue
+[2025-10-11T11:01:39.761+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:01:39.761+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:01:39.772+0000] {processor.py:925} INFO - DAG(s) 'pyspark_demo' retrieved from /opt/airflow/dags/pyspark_demo.py
+[2025-10-11T11:01:39.790+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:01:39.790+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-11T11:01:39.805+0000] {logging_mixin.py:190} INFO - [2025-10-11T11:01:39.805+0000] {dag.py:4180} INFO - Setting next_dagrun for pyspark_demo to None, run_after=None
+[2025-10-11T11:01:39.816+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/pyspark_demo.py took 0.060 seconds

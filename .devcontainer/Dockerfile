@@ -25,7 +25,9 @@ RUN --mount=type=cache,target=/root/.cache/uv \
     uv pip install --system pyspark>=4.0.0 minio>=7.1.0 kafka-python>=2.0.2 \
     psycopg2-binary>=2.9.0 redis>=4.5.0 requests>=2.28.0 pandas>=1.5.0 \
     pyarrow>=10.0.0 streamlit>=1.49.1 confluent-kafka>=2.11.1 \
-    python-dotenv>=1.1.1 grpcio>=1.74.0 grpcio-status>=1.74.0
+    python-dotenv>=1.1.1 grpcio>=1.74.0 grpcio-status>=1.74.0 \
+    apache-airflow-providers-postgres>=5.0.0 apache-airflow-providers-redis>=3.0.0 \
+    apache-airflow-providers-apache-spark>=4.0.0 apache-airflow-providers-apache-kafka>=1.0.0
 
 COPY . .
 

@@ -1,0 +1,50 @@
+[2025-10-11T10:57:32.829+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-11T10:57:32.840+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pyspark_demo.test_pyspark manual__2025-10-11T10:56:43+00:00 [queued]>
+[2025-10-11T10:57:32.846+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pyspark_demo.test_pyspark manual__2025-10-11T10:56:43+00:00 [queued]>
+[2025-10-11T10:57:32.855+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-10-11T10:57:32.863+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): test_pyspark> on 2025-10-11 10:56:43+00:00
+[2025-10-11T10:57:32.868+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=132) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-11T10:57:32.870+0000] {standard_task_runner.py:72} INFO - Started process 133 to run task
+[2025-10-11T10:57:32.870+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'pyspark_demo', 'test_pyspark', 'manual__2025-10-11T10:56:43+00:00', '--job-id', '35', '--raw', '--subdir', 'DAGS_FOLDER/pyspark_demo.py', '--cfg-path', '/tmp/tmpt8556lv4']
+[2025-10-11T10:57:32.870+0000] {standard_task_runner.py:105} INFO - Job 35: Subtask test_pyspark
+[2025-10-11T10:57:32.901+0000] {task_command.py:467} INFO - Running <TaskInstance: pyspark_demo.test_pyspark manual__2025-10-11T10:56:43+00:00 [running]> on host a80bb144065b
+[2025-10-11T10:57:32.948+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pyspark_demo' AIRFLOW_CTX_TASK_ID='test_pyspark' AIRFLOW_CTX_EXECUTION_DATE='2025-10-11T10:56:43+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-11T10:56:43+00:00'
+[2025-10-11T10:57:32.949+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-11T10:57:35.175+0000] {logging_mixin.py:190} INFO - ✅ PySpark funcionando!
+[2025-10-11T10:57:36.820+0000] {logging_mixin.py:190} INFO - DataFrame criado com 10 linhas
+[2025-10-11T10:57:37.112+0000] {logging_mixin.py:190} INFO - +------+-------+
+|number|squared|
++------+-------+
+|     0|      0|
+|     1|      1|
+|     2|      4|
+|     3|      9|
+|     4|     16|
+|     5|     25|
+|     6|     36|
+|     7|     49|
+|     8|     64|
+|     9|     81|
++------+-------+
+[2025-10-11T10:57:37.113+0000] {python.py:240} INFO - Done. Returned value was: success
+[2025-10-11T10:57:37.115+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/pyspark/sql/connect/client/reattach.py:191: UserWarning: ReleaseExecute failed with exception: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.CANCELLED
+	details = "Channel closed!"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"Channel closed!", grpc_status:1, created_time:"2025-10-11T10:57:37.113424814+00:00"}"
+>.
+  warnings.warn(f"ReleaseExecute failed with exception: {e}.")
+
+[2025-10-11T10:57:37.115+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/pyspark/sql/connect/client/reattach.py:191: UserWarning: ReleaseExecute failed with exception: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.CANCELLED
+	details = "Channel closed!"
+	debug_error_string = "UNKNOWN:Error received from peer  {created_time:"2025-10-11T10:57:37.113305932+00:00", grpc_status:1, grpc_message:"Channel closed!"}"
+>.
+  warnings.warn(f"ReleaseExecute failed with exception: {e}.")
+
+[2025-10-11T10:57:37.131+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-11T10:57:37.132+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=pyspark_demo, task_id=test_pyspark, run_id=manual__2025-10-11T10:56:43+00:00, execution_date=20251011T105643, start_date=20251011T105732, end_date=20251011T105737
+[2025-10-11T10:57:37.171+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-11T10:57:37.185+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-11T10:57:37.187+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

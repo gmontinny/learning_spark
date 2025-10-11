@@ -1,8 +1,8 @@
 [project]
-name = "learning-spark"
+name = "airflow-datalake"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
+description = "Airflow Data Lake with Kafka, Spark, MinIO, StarRocks and Superset"
+readme = "README-AIRFLOW.md"
 requires-python = ">=3.10"
 dependencies = [
     "pyspark>=4.0.0",
@@ -18,6 +18,10 @@ dependencies = [
     "python-dotenv>=1.1.1",
     "grpcio>=1.74.0",
     "grpcio-status>=1.74.0",
+    "apache-airflow-providers-postgres>=5.0.0",
+    "apache-airflow-providers-redis>=3.0.0",
+    "apache-airflow-providers-apache-spark>=4.0.0",
+    "apache-airflow-providers-apache-kafka>=1.0.0",
 ]
 
 [dependency-groups]

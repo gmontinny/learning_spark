@@ -1,34 +1,32 @@
-# The name of the Docker Compose file
-COMPOSE_FILE = docker-compose.yml
-
-
-#Run Spark script
-run_spark:
-	python src/main.py data/mm_dataset.csv
+# Airflow Data Lake Project
+COMPOSE_FILE = docker-compose-airflow.yml
 
 # Activate environment
-
 activate:
 	source .venv/bin/activate
 
-# Run the containers in the background
+# Airflow services
 up:
 	docker-compose -f $(COMPOSE_FILE) up -d
 
-# Stop the containers
 down:
 	docker-compose -f $(COMPOSE_FILE) down
 
-# Rebuild the Docker image and restart the containers
-rebuild: build down up
+init:
+	docker-compose -f $(COMPOSE_FILE) up airflow-init
 
-# Show logs
 logs:
-	docker-compose -f $(COMPOSE_FILE) logs
+	docker-compose -f $(COMPOSE_FILE) logs -f
 
-# Open the browser
+restart:
+	make down && make up
+
+rebuild:
+	make down && make up
+
+# Open Airflow UI
 browse:
-	open http://localhost:4040
+	open http://localhost:8080
 
 unit-tests:
 	@echo "Running unit tests..."
